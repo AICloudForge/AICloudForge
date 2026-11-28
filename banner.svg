@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#1b2550"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#6366f1"/><stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.05"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300M1000 0V300M1100 0V300"/></g>
+  <g fill="#22d3ee" opacity="0.6"><circle cx="980" cy="70" r="4"/><circle cx="1060" cy="120" r="5"/><circle cx="1010" cy="200" r="4"/><circle cx="1120" cy="230" r="3"/><circle cx="930" cy="160" r="3"/></g>
+  <g fill="none" stroke="#6366f1" stroke-opacity="0.5" stroke-width="2"><path d="M980 70L1060 120L1010 200L1120 230M1060 120L930 160L1010 200"/></g>
+  <text x="70" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="url(#g)">AICloudForge</text>
+  <text x="72" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cbd5e1">Forging AI agents, cloud pipelines &amp; automation — built in public</text>
+  <text x="72" y="240" font-family="Consolas, Menlo, monospace" font-size="20" fill="#22d3ee">RAG · MCP · Agentic AI · LLMs · Kubernetes · AWS · GitHub Actions · n8n</text>
+</svg>
